@@ -1,0 +1,178 @@
+Apple Health export, written by an iOS Shortcut. Every run overwrites this file.
+Format: each block starts with @metric|content. The lists below it match line by line: date, value, unit (sleep: start, stage, end).
+Always read the unit. Energy can be in kcal, kJ or J depending on the phone (1 kcal = 4184 J).
+Daily totals: the oldest day is cut off, ignore it. Today is not over yet.
+Steps and active calories add up all devices, so they can be too high if a phone and a watch or ring recorded the same activity.
+Sleep: Awake and In Bed are not sleep. Count overlapping times only once.
+Missing days were not recorded. They are not zero.
+If the last line is not @END, the file is incomplete.
+Updated: 2026-03-12 14:32
+
+@Dietary Calories|daily totals, last 30 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+1240
+2310
+2185
+1020
+#unit
+kcal
+kcal
+kcal
+kcal
+
+@Protein|daily totals, last 30 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+68
+121.5
+109
+44
+#unit
+g
+g
+g
+g
+
+@Carbohydrates|daily totals, last 30 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+152
+264
+241
+118
+#unit
+g
+g
+g
+g
+
+@Total Fat|daily totals, last 30 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+39
+82.5
+76
+37
+#unit
+g
+g
+g
+g
+
+@Fiber|daily totals, last 30 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+14
+27
+31.5
+9
+#unit
+g
+g
+g
+g
+
+@Steps|daily totals, last 8 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+4120
+9875
+7340
+2210
+#unit
+count
+count
+count
+count
+
+@Active Calories|daily totals, last 8 days
+#date
+2026-03-12
+2026-03-11
+2026-03-10
+2026-03-09
+#value
+215
+540
+385
+120
+#unit
+kcal
+kcal
+kcal
+kcal
+
+@Weight|single readings, last 400 days, latest 30 at most
+#date
+2026-03-12 07:00
+2026-03-11 07:01
+2026-03-10 07:02
+#value
+68.4
+68.6
+68.3
+#unit
+kg
+kg
+kg
+
+@Resting Heart Rate|single readings, last 60 days, latest 30 at most
+#date
+2026-03-12 07:00
+2026-03-11 07:01
+2026-03-10 07:02
+#value
+57
+59
+58
+#unit
+count/min
+count/min
+count/min
+
+@Sleep|single readings, last 3 days, latest 250 at most
+#start
+2026-03-12 06:10
+2026-03-12 04:20
+2026-03-12 03:35
+2026-03-12 03:30
+2026-03-11 23:15
+#stage
+REM
+Core
+Deep
+Awake
+Core
+#end
+2026-03-12 06:45
+2026-03-12 06:10
+2026-03-12 04:20
+2026-03-12 03:35
+2026-03-12 03:30
+
+@END
