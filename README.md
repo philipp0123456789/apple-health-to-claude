@@ -29,10 +29,12 @@ You should now have `health.txt` in your Dropbox. It should look like [this exam
 
 **4. Automate it**
 
-In Shortcuts → Automation, create two **App** automations that run the shortcut. Set both to **Run Immediately**.
+In Shortcuts → Automation, create an automation that runs the shortcut and set it to **Run Immediately**. Any trigger works, so pick what fits your day. I use two **App** automations:
 
-- Your food tracker **is closed**
+- My food tracker **is closed**
 - Claude **is opened**
+
+Health data can only be read while the iPhone is unlocked, so a trigger that fires while you're using the phone is more reliable than a fixed time. Closing the food tracker exports a meal right after you log it, and opening Claude refreshes everything else, like steps, just before you ask.
 
 **5. Connect Claude**
 
