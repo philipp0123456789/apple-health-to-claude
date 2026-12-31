@@ -6,7 +6,11 @@ An iOS Shortcut that writes your Apple Health data to a text file in Dropbox, so
 food tracker / watch / ring → Apple Health → Shortcut → Dropbox → AI assistant
 ```
 
-Claude and ChatGPT have their own Apple Health integrations. As of December 2026, Claude's is in beta, US only and needs a paid plan ([help page](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps)). ChatGPT's launched for US users in July 2026 ([MacRumors](https://www.macrumors.com/2026/07/23/chatgpt-apple-health-integration/)). If you can use one of those, do that. This is for everyone else.
+Some assistants can connect to Apple Health directly. If yours can, use that, it's less work. This is for everyone else. As of December 2026:
+
+- **US only:** [Claude](https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps) (beta, paid plans), [ChatGPT](https://help.openai.com/en/articles/20001036-health-in-chatgpt), [Perplexity](https://www.perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health) (Pro and Max) and [Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-copilot/copilot-health) (Microsoft 365 subscribers)
+- **Announced:** [Gemini](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/)
+- **Has a connector, but I don't know in which countries it works:** [Grok Bot](https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/) and Meta's Muse
 
 ## Setup
 
