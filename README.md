@@ -48,6 +48,8 @@ Then ask something like "What's left for today?". If Claude can't find the file,
 
 The shortcut exports ten: calories, protein, carbs, fat, fiber, steps, active calories, weight, resting heart rate and sleep.
 
+Why only ten? A metric without any data stops the whole shortcut, and iOS asks for access to each one separately. So I kept it to common ones, and you add what you have. Shortcuts can read 154 in total, all listed in [METRICS.md](METRICS.md). My own version uses 50.
+
 Each one is a block of three actions: *Find Health Samples*, *Text*, *Add to Variable*.
 
 - **Remove a metric:** delete its three actions.
